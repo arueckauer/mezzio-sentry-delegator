@@ -21,7 +21,7 @@
         "ext-curl": "*",
         "laminas/laminas-servicemanager": "^3.22 || ^4.2",
         "laminas/laminas-stratigility": "^3.12 || ^4.0",
-        "sentry/sentry": "^4.0"
+        "sentry/sentry": "^5.0"
     },
     "require-dev": {
         "ergebnis/composer-normalize": "~2.57.0",
